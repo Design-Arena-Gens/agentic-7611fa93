@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-slateBg text-white font-sans antialiased min-h-screen;
+  background-image: radial-gradient(circle at 20% 20%, rgba(31, 117, 255, 0.18), transparent 55%),
+    radial-gradient(circle at 80% 0%, rgba(255, 122, 31, 0.15), transparent 45%),
+    radial-gradient(circle at 50% 100%, rgba(31, 117, 255, 0.12), transparent 60%);
+  background-attachment: fixed;
+}
+
+a {
+  @apply text-neonBlue hover:text-white transition-colors;
+}
